@@ -1,0 +1,5 @@
+{
+  "name": "DiaperScout - Buscador de Preços",
+  "description": "Um buscador inteligente de preços de fraldas que utiliza o Google Shopping via Gemini AI para encontrar as melhores ofertas baseadas em região, marca e tamanho.",
+  "requestFramePermissions": []
+}
